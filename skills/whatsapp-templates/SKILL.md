@@ -1,6 +1,6 @@
 ---
 name: whatsapp-templates
-description: Diseña, para un agente de WhatsApp (Cloud API de Meta), el set de plantillas en categoría Utilidad y el motor de envíos que aprovecha la ventana de 24 h (cron determinístico + heartbeat). Lee la especificación del agente, propone las plantillas y el motor en un borrador, escribe el paso a paso para crearlas en WhatsApp Manager y deja listas dos tareas (crear las plantillas en Meta; implementar el cron y el heartbeat). Úsalo después de `whatsapp-onboarding`, cuando el agente necesita escribir primero (recordatorios, citas, avisos a supervisores) o cuando se pierden usuarios porque la ventana de 24 h se cierra. Uso: /whatsapp-templates <negocio o agente>.
+description: Diseña, para un agente de WhatsApp (Cloud API de Meta), el set de plantillas en categoría Utilidad y el motor de envíos que aprovecha la ventana de 24 h (cron determinístico + heartbeat). Lee la especificación del agente, propone las plantillas y el motor en un borrador, escribe el paso a paso para crearlas en WhatsApp Manager y deja listas dos tareas (crear las plantillas en Meta; implementar el cron y el heartbeat). Úsalo después de `whatsapp-cloud-api`, cuando el agente necesita escribir primero (recordatorios, citas, avisos a supervisores) o cuando se pierden usuarios porque la ventana de 24 h se cierra. Uso: /whatsapp-templates <negocio o agente>.
 ---
 
 # whatsapp-templates
@@ -9,8 +9,8 @@ WhatsApp solo deja escribir libremente dentro de las **24 h** siguientes al últ
 
 Este skill produce dos cosas: el **set de plantillas** y la **especificación del motor de envíos** que decide cuándo usar mensaje libre y cuándo plantilla.
 
-## Relación con `whatsapp-onboarding`
-- `whatsapp-onboarding` da de alta el número (app, WABA, usuario del sistema, Chatwoot, webhook, prueba de punta a punta). **Este skill empieza donde termina ese:** el canal ya entrega mensajes y el agente está conectado o por conectarse.
+## Relación con los otros skills
+- `whatsapp-cloud-api` da de alta el número en Meta (app, WABA, usuario del sistema, webhook, prueba de envío) y `whatsapp-chatwoot` lo conecta a Chatwoot. **Este skill empieza donde terminan esos:** el canal ya entrega mensajes y el agente está conectado o por conectarse. No depende de Chatwoot: sirve con cualquier bandeja o servidor.
 - No repitas aquí pasos del alta. Los IDs (portfolio, cuenta de WhatsApp, Phone number ID) se leen del registro del alta.
 - Requisito que viene del alta: **método de pago** en la cuenta de WhatsApp (sin él, Meta no entrega plantillas). Si falta, es un pendiente del negocio; no se resuelve aquí.
 

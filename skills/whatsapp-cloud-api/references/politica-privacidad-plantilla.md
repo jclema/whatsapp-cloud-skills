@@ -1,6 +1,6 @@
 # Plantilla: política de privacidad para el canal de WhatsApp de un negocio
 
-Uso: prerrequisito 5 del runbook, cuando el negocio no tiene política propia. Hace falta una URL pública para publicar la app de Meta (paso 6).
+Uso: prerrequisito 4 del runbook, cuando el negocio no tiene política propia. Hace falta una URL pública para publicar la app de Meta (paso 5).
 
 - **No es asesoría legal.** Es un punto de partida escrito para Perú (Ley N.° 29733). En otro país, cambia la ley, la autoridad y los derechos de la sección 7. El negocio la revisa con su asesor: se publica a su nombre.
 - Completa lo que está entre [corchetes] con datos del negocio: razón social, número de identificación tributaria, dirección y correo.
