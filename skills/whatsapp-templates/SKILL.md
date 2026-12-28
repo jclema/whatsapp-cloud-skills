@@ -24,7 +24,7 @@ Este skill produce dos cosas: el **set de plantillas** y la **especificación de
 ## Paso 1 — Leer la especificación y el contexto
 1. Lee la especificación del agente (documento de diseño, propuesta o lo que haya) y el registro del alta de WhatsApp. Si no hay especificación escrita, hazle estas preguntas a la persona.
 2. Extrae y anota en el borrador, con la sección de la especificación de cada dato:
-   - **Objetivo** del agente (qué tiene que lograr cada usuario; p. ej. «terminar las 13 etapas»).
+   - **Objetivo** del agente (qué tiene que lograr cada usuario; p. ej. «terminar las 8 etapas»).
    - **Roles** que reciben mensajes: usuario final, supervisor o jefe, responsable del negocio; y qué ve cada uno (p. ej. solo su gente).
    - **Secuencia de pasos** del usuario (etapas, citas, pedidos) y qué cuenta como «acción pendiente».
    - **Reglas de horario y de contacto:** franja que elige el usuario, días, permiso de contacto, «luego», «pausar», «solo a demanda».
@@ -38,7 +38,7 @@ Este skill produce dos cosas: el **set de plantillas** y la **especificación de
 **Principios** (van al borrador, adaptados al caso):
 1. **La plantilla solo abre la puerta.** Texto corto y concreto, con un botón de respuesta rápida («Seguir»). Al tocarlo se abre la ventana de 24 h y el agente sigue con mensajes libres; la motivación y el contenido van ahí, no en la plantilla.
 2. **Categoría Utilidad.** Meta la acepta si el contenido es **no promocional** y **específico del usuario** (su servicio, su cuenta, su proceso) o esencial para él (seguridad). Nada de «¡no te lo pierdas!», «aprovecha», exclamaciones en serie ni retargeting. Guía: developers.facebook.com, «Template categorization».
-3. **Progreso visible y pasos chicos** («Etapa 3 de 13»): es el motivador honesto que permite Utilidad.
+3. **Progreso visible y pasos chicos** («Etapa 3 de 8»): es el motivador honesto que permite Utilidad.
 4. **La presión social la pone el supervisor, no el agente.** El agente no pasa del tope; el supervisor recibe un resumen de su gente.
 
 **Reglas de formato de Meta** (se validan al guardar; confirma las vigentes en la documentación de Meta):
@@ -50,7 +50,7 @@ Este skill produce dos cosas: el **set de plantillas** y la **especificación de
 - **pie** fijo, sin variables, ≤ 60 caracteres. En las del usuario y el supervisor, con la opción de pausa usando **la misma palabra que el agente reconoce** (si el agente no tiene «PAUSAR», se le agrega o se usa la suya). Los avisos críticos al responsable llevan otro pie, sin pausa;
 - **botones de respuesta rápida** con etiquetas cortas (≤ 25 caracteres) y distintas. Evita los botones URL si el agente puede mandar el enlace al abrirse la ventana: así la plantilla no depende de la URL;
 - **período de validez** (`message_send_ttl_seconds`; en Utilidad, de 30 s a 12 h): para citas y recordatorios, no más que la duración de la franja (máximo 12 h), para que no llegue fuera de ella; 1 h para avisos urgentes;
-- los números que pueden cambiar («de 13 etapas») van como variable o se confirman como fijos, para no tener que rehacer plantillas;
+- los números que pueden cambiar («de 8 etapas») van como variable o se confirman como fijos, para no tener que rehacer plantillas;
 - ningún punto ni signo pegado justo después de la última variable: termina la frase con texto;
 - nombre: `<negocio>_<proposito>` en minúsculas (`acme_pendiente_1`).
 
